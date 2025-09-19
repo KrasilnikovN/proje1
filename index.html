@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title></title>
+  </head>
+  <body>
+    <form>
+    <input type="number" placeholder="X" id="x">
+    <input type="number" placeholder="Верхний предел" id="v">
+    <button type="button" onclick="calc()">Высчитать</button>
+    </form>
+    <script type="text/javascript">
+      function calc() {
+        var x = document.getElementById('x').value;
+        var v = document.getElementById('v').value;
+        var result = 0;
+        for (var n = 0; n <= v; n++) {
+          result += ((-1) ** n * x ** (2 * n + 1)) / (2 * n + 1);
+        }
+        document.write(result);
+      }
+    </script>
+  </body>
+</html>
